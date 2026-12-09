@@ -1,0 +1,14 @@
+services:
+  web:
+    build: .
+    image: week1-nginx:multistage
+    ports:
+      - "${NGINX_PORT:-8080}:80"
+    environment:
+      NGINX_PORT: ${NGINX_PORT:- 8080}
+      SITE_ROOT: ${SITE_ROOT:-/usr/share/nginx/html}
+      LOG_LEVEL: ${LOG_LEVEL:-warn}
+    volumes:
+      - nginx_logs:/var/log/nginx
+volumes:
+  nginx_logs:

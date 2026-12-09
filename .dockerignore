@@ -1,0 +1,14 @@
+# Version control & editor folders
+.git
+.gitignore
+.vscode
+
+# Pyhton & Node environment / cahces
+venv 
+virtual
+__pychace__
+*.pyc
+node_modules
+
+# Docs
+*.md

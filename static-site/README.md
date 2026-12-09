@@ -53,5 +53,6 @@
 1. The users clicks the submit button 
 2. The broswers creates the submit event
 3. The submit event is passed to the eventListener function
-4. The event function then prevents the default reload of the page and reads the texts out of the input fields and validates it,displaying a custom error messgae into the DOM if it doesn't pass
-5. Confirmation message is shown on th page
+4. The eventListener function then prevents the default reload of the page and reads the texts out of the input fields and validates it
+5. If invalid it injects a custom error message into the DOM
+6. If valid it clears any previous errors and renders a comfirmation message into the DOM
